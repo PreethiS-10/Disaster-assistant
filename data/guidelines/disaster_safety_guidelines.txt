@@ -1,0 +1,366 @@
+# NDMA — National Disaster Management Authority
+# Disaster Preparedness & Response Guidelines
+# (Built-in reference document for RAG system)
+
+---
+
+## EARTHQUAKE RESPONSE PROTOCOL
+
+### Before an Earthquake
+- Identify safe spots in each room (under sturdy tables, against interior walls)
+- Practice DROP, COVER, HOLD ON drills every 6 months
+- Secure heavy furniture and appliances to walls
+- Keep emergency supplies in an accessible location
+- Know how to shut off gas, water, and electricity
+- Create a family communication plan
+
+### During an Earthquake
+DROP: Drop to hands and knees before the earthquake knocks you down
+COVER: Cover your head and neck with your arms; crawl under a desk/table if nearby
+HOLD ON: Hold on to your shelter and be prepared to move with it
+
+If INDOORS:
+- Stay inside; do not run outside — most injuries occur from falling debris when people try to flee
+- Stay away from windows, fireplaces, and heavy furniture
+- If in bed, stay there and protect your head with a pillow
+
+If OUTDOORS:
+- Move away from buildings, streetlights, and utility wires
+- Once in the open, drop to the ground and stay until shaking stops
+
+If in a VEHICLE:
+- Pull over safely, away from buildings, trees, overpasses, and wires
+- Stay inside until shaking stops
+- Proceed carefully; watch for road damage, fallen objects
+
+### After an Earthquake
+- Expect aftershocks; take cover when you feel them
+- Check for injuries; do not move seriously injured persons
+- Check for hazards: gas leaks (smell), fires, structural damage
+- Open cabinet doors carefully
+- Use text messages to communicate (networks less congested)
+- Monitor emergency broadcasts via battery-powered radio
+- Photograph all damage before cleaning up (insurance)
+
+---
+
+## FLOOD EMERGENCY PROCEDURES
+
+### Flood Types
+- Flash Flood: Develops within 6 hours; most dangerous — EVACUATE IMMEDIATELY
+- River Flood: Develops over days; more warning time
+- Coastal Flood: Storm surge from hurricanes/cyclones
+- Urban Flood: Heavy rainfall overwhelms drainage
+
+### Before Flooding
+- Know your flood zone (Zone A/AE = high risk)
+- Sign up for local emergency alerts
+- Elevate electrical panel, water heater, appliances
+- Clear gutters and downspouts
+- Build/buy flood barriers (sandbags)
+- Document valuables and important papers
+
+### During a Flood
+CRITICAL RULES:
+- NEVER walk through moving water (6 inches can knock you down)
+- NEVER drive through flooded roads ("Turn Around, Don't Drown")
+- 12 inches of water can carry most vehicles
+- 2 feet of water can carry away SUVs and trucks
+
+Actions:
+- If safe, turn off utilities at main switches
+- Disconnect electrical appliances (do not touch if wet)
+- Move to higher floors or roof if trapped
+- Signal for help with bright cloth or flashlight
+
+### After a Flood
+- Do not return until authorities declare it safe
+- Wear rubber boots and gloves when cleaning
+- Document damage extensively before cleanup
+- Boil water until water system is declared safe
+- Throw away food that touched floodwater
+- Watch for mold — begins within 24-48 hours
+- Report downed power lines; do not approach
+
+---
+
+## CYCLONE / HURRICANE SAFETY
+
+### Cyclone Categories (Saffir-Simpson Scale)
+- Category 1: Winds 74-95 mph — Some damage
+- Category 2: Winds 96-110 mph — Extensive damage
+- Category 3: Winds 111-129 mph — Devastating damage ⚠️
+- Category 4: Winds 130-156 mph — Catastrophic damage ⚠️⚠️
+- Category 5: Winds 157+ mph — Total destruction ⚠️⚠️⚠️
+
+### Pre-Cyclone Preparation (72 hours before)
+- Board up windows and reinforce garage doors
+- Bring in outdoor furniture, decorations, garbage cans
+- Fill vehicles with fuel
+- Withdraw cash (ATMs may not work)
+- Charge all devices and backup batteries
+- Stock 3-7 days of supplies
+
+### Evacuation Decision
+EVACUATE if:
+- In Zone A or B flood zones
+- In a mobile/manufactured home
+- Near coast (storm surge risk)
+- Ordered to evacuate by authorities
+- Category 3+ storm approaching
+
+Evacuation route: Follow official routes only. Do not use shortcuts.
+
+### During the Storm
+- Shelter in interior room, lowest floor above flood level
+- Stay away from windows and glass doors
+- Do NOT go outside during the "eye" (calm center) — the dangerous eyewall returns
+- Fill bathtub with water (for flushing after storm)
+
+### After the Cyclone
+- Wait for official all-clear before going outside
+- Watch for downed power lines, standing water, gas leaks
+- Do not use generators, grills, or camp stoves indoors
+- Document all damage for insurance claims
+
+---
+
+## TSUNAMI WARNING PROTOCOL
+
+### Natural Warning Signs (may precede official warning)
+1. Strong or unusual earthquake felt near coast
+2. Ocean suddenly recedes (exposes seafloor) — EXTREME DANGER SIGN
+3. Loud, unusual roar from the ocean
+4. Strange behaviour of animals (moving to high ground)
+
+### IMMEDIATE ACTIONS — DO NOT WAIT FOR OFFICIAL WARNING
+
+Step 1: Move inland or to high ground IMMEDIATELY
+- Go to at least 30 meters (100 feet) above sea level
+- OR go at least 3 km (2 miles) inland
+- If you can see the wave, you are too close
+
+Step 2: Walk quickly — do not drive if roads are congested
+Step 3: Do not go to shore to watch the wave
+Step 4: Stay away until officials give all-clear (multiple waves may arrive)
+
+### After a Tsunami
+- Do not return until official all-clear issued
+- Multiple waves can occur over hours
+- Tsunami-damaged areas have submerged hazards
+- Floodwater is contaminated — avoid contact
+
+---
+
+## WILDFIRE SAFETY
+
+### Fire Behaviour Basics
+- Wind direction determines fire spread
+- Fires move faster uphill
+- Embers can travel 1-2 km ahead of main fire
+- Warning signs: unusual smell, smoky haze, darkening sky
+
+### Home Preparation (Fire Season)
+- Clear 30-100 feet of defensible space around home
+- Use fire-resistant landscaping
+- Install ember-resistant vents
+- Clear gutters of leaves and debris
+- Close all windows and doors before evacuating
+
+### Evacuation — GO EARLY
+- Leave when officials recommend evacuation preparation (not when ordered)
+- Delay costs lives — roads become gridlocked
+- If power is out, traffic signals will be dark
+- Follow designated evacuation routes
+
+What to bring:
+- Medications and medical equipment
+- Important documents (ID, insurance, deeds)
+- Phones and chargers
+- Cash
+- Clothing for several days
+- Pet supplies and carriers
+- Prescription glasses/contacts
+
+### If Trapped by Wildfire
+If in a vehicle:
+- Park away from trees and brush
+- Close all windows and vents
+- Cover yourself with a wool blanket
+- Stay in vehicle — it provides better protection than outside
+- Call 911; give exact location
+
+If on foot:
+- Find a ditch, pond, or flat, clear area
+- Lie flat and cover your body
+- Cover airways with cloth to filter smoke
+
+---
+
+## GENERAL EMERGENCY PREPAREDNESS
+
+### Emergency Supply Kit
+Water:
+- Minimum 1 gallon per person per day
+- 3-day minimum (7 days recommended)
+- Pets need 1 quart per day
+
+Food:
+- 3-7 day supply of non-perishable food
+- Manual can opener
+- Include comfort/stress food
+- Baby food, formula if needed
+
+Communication:
+- Battery-powered or hand-crank NOAA radio
+- Fully charged portable phone charger
+- Local area maps (offline)
+- Whistle to signal rescuers
+
+First Aid:
+- Complete first aid kit
+- 30-day supply of prescription medications
+- Glasses/contacts and supplies
+- Hearing aids with extra batteries
+
+Documents (in waterproof container):
+- Copies of ID, passports, birth certificates
+- Insurance policies and medical records
+- Bank account information
+- Emergency contact list
+
+Tools:
+- Flashlight with extra batteries
+- Multi-purpose tool
+- Duct tape
+- Plastic sheeting (for sheltering in place)
+- Dust masks (N95 minimum)
+- Sanitation supplies
+
+### Emergency Contacts — India
+- National Emergency: 112
+- Police: 100
+- Fire Services: 101
+- Medical Emergency: 108
+- NDMA Helpline: 1078
+- Coast Guard: 1554
+- Railway Emergency: 1072
+- Child Helpline: 1098
+
+### Emergency Contacts — USA
+- Emergency: 911
+- FEMA: 1-800-621-3362
+- American Red Cross: 1-800-RED-CROSS (1-800-733-2767)
+- National Poison Control: 1-800-222-1222
+- National Suicide Prevention: 988
+- Crisis Text Line: Text HOME to 741741
+
+### Shelter-in-Place Protocol
+When to shelter in place:
+- Hazardous material spill nearby
+- Chemical/biological attack warning
+- Blizzard or extreme weather
+- Nuclear/radiological event
+
+Steps:
+1. Go inside immediately; bring pets
+2. Close and lock all windows and doors
+3. Turn off HVAC (heating/cooling/ventilation)
+4. Seal gaps under doors with wet towels
+5. Turn on battery-powered radio for updates
+6. Stay until authorities give all-clear
+
+---
+
+## HEAT WAVE EMERGENCY
+
+### Heat-Related Illnesses
+
+Heat Cramps (mild):
+- Painful muscle cramps during exercise
+- Treatment: Rest, cool place, water/sports drink
+
+Heat Exhaustion (moderate — URGENT):
+- Heavy sweating, weakness, cold/pale/clammy skin
+- Weak pulse, nausea, fainting
+- Treatment: Cool immediately; cool water, wet cloths; call doctor
+
+Heat Stroke (severe — MEDICAL EMERGENCY):
+- Temperature above 103°F/39.4°C
+- Hot, red, dry/damp skin; rapid strong pulse; confusion
+- May lose consciousness
+- Call 911 IMMEDIATELY; cool person rapidly by any means
+
+### Protecting Yourself
+- Stay in air-conditioned spaces 10am-6pm
+- Drink 2-4 cups (480-960ml) of water per hour during activity
+- Avoid alcohol, caffeine, sugary drinks
+- Wear light-coloured, loose, breathable clothing
+- Use sunscreen SPF 30+; wear hat and sunglasses
+- Check on elderly, infants, pets
+
+### High-Risk Groups
+- Elderly (65+)
+- Young children
+- People with chronic medical conditions
+- Those who work outdoors
+- Athletes
+
+---
+
+## COLD WEATHER EMERGENCY
+
+### Hypothermia
+Signs: Shivering, exhaustion, confusion, fumbling hands, memory loss, slurred speech
+MEDICAL EMERGENCY if core temp below 35°C (95°F)
+
+Treatment:
+- Move to warm room
+- Remove wet clothing
+- Warm centre of body first (chest, neck, head, groin)
+- Use warm (not hot) beverages if conscious
+- Do NOT apply direct heat; DO NOT give alcohol
+
+### Frostbite
+Signs: Numbness, redness, white/grayish-yellow skin, hard/waxy feel
+Affected areas: Fingers, toes, ears, nose, cheeks
+
+Treatment:
+- Go to warm location
+- Do NOT rub frostbitten areas
+- Soak in warm (not hot) water 40-42°C
+- Do NOT walk on frostbitten feet
+- Seek medical attention immediately
+
+---
+
+## LANDSLIDE/MUDSLIDE SAFETY
+
+### Warning Signs
+- Sudden increase/decrease in stream water levels
+- Cracks in ground, road, or pavement
+- Unusual sounds: cracking trees, boulders knocking
+- Tilting trees, poles, fences
+- Unusual odour (newly exposed soil)
+
+### High-Risk Periods
+- During/after heavy rainfall
+- After wildfires (burned slopes)
+- After earthquakes
+- Spring snowmelt
+
+### Immediate Actions
+If indoors during a landslide:
+- Move to upper floor
+- Get under a sturdy desk/table
+
+If outdoors:
+- Move away from landslide path immediately
+- Run to nearest high ground out of path
+- Never cross a landslide path
+
+After a landslide:
+- Stay away from slide area — secondary slides possible
+- Check for injured and trapped persons
+- Report to local emergency authority
+- Watch for flooding (may follow)
