@@ -8,6 +8,8 @@ langchain==0.2.6
 langchain-openai==0.1.13
 langchain-mistralai==0.1.8
 langchain-community==0.2.6
+langchain-huggingface==0.0.3
+langchain-ollama==0.1.0
 openai==1.35.3
 mistralai==0.4.2
 
@@ -40,3 +42,4 @@ unstructured==0.14.7
 python-dotenv==1.0.1
 loguru==0.7.2
 pytz==2024.1
+sentence-transformers

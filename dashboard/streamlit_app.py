@@ -153,6 +153,14 @@ html, body, [class*="css"] {
     0%, 100% { opacity: 1; }
     50% { opacity: 0.4; }
 }
+@keyframes blink {
+    0%, 100% { box-shadow: 0 0 20px rgba(239,68,68,0.8), inset 0 0 15px rgba(239,68,68,0.1); border-color: rgba(239,68,68,0.9); }
+    50% { box-shadow: 0 0 5px rgba(239,68,68,0.2), inset 0 0 2px rgba(239,68,68,0.0); border-color: rgba(239,68,68,0.4); }
+}
+.critical-alert {
+    animation: blink 1.8s ease-in-out infinite;
+    border-left-width: 6px !important;
+}
 .live-dot {
     display: inline-block;
     width: 8px; height: 8px;
@@ -555,14 +563,17 @@ def render_event_feed(events: list[dict]) -> Optional[int]:
 
         bar_pct = int(score * 10)
         bar_color = {"high": "#ef4444", "medium": "#f59e0b", "low": "#22c55e"}.get(sev, "#6b7280")
-
+        
+        is_critical = sev == "high" and idx < 3
+        card_class = "disaster-card critical-alert" if is_critical else "disaster-card"
+        
         card_html = f"""
-        <div class="disaster-card" style="border-left: 3px solid {bar_color};">
+        <div class="{card_class}" style="border-left: 3px solid {bar_color};">
             <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:8px;">
                 <div style="flex:1;min-width:0;">
                     <div style="font-weight:600;font-size:0.9rem;margin-bottom:4px;
                         white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">
-                        {icon} {title[:90]}
+                        {icon} {title[:90]} {'<span style="color:#ef4444;font-size:0.7rem;">🚨 CRITICAL</span>' if is_critical else ''}
                     </div>
                     <div style="color:#94a3b8;font-size:0.78rem;margin-bottom:6px;">
                         📍 {loc[:50]} &nbsp;·&nbsp; 🕐 {ago} &nbsp;·&nbsp; {src[:30]}
@@ -581,7 +592,7 @@ def render_event_feed(events: list[dict]) -> Optional[int]:
         """
         st.markdown(card_html, unsafe_allow_html=True)
 
-        if st.button(f"🔍 Analyse", key=f"sel_{idx}", use_container_width=False):
+        if st.button(f"🔍 Analyse {'🚨' if is_critical else ''}", key=f"sel_{idx}", use_container_width=False):
             selected_idx = idx
 
     return selected_idx
@@ -625,17 +636,29 @@ def render_event_detail(event: dict, event_idx: int):
     with tab1:
         with st.spinner("Generating AI summary…"):
             summary = summarise_event(event)
-        st.markdown(
-            f'<div class="alert-{sev}">{summary}</div>',
-            unsafe_allow_html=True,
-        )
+            
+        def stream_summary():
+            for word in summary.split(" "):
+                yield word + " "
+                time.sleep(0.03)
+
+        st.markdown(f'<div class="alert-{sev}">', unsafe_allow_html=True)
+        st.write_stream(stream_summary)
+        st.markdown('</div>', unsafe_allow_html=True)
+        
         if event.get("url"):
             st.markdown(f"🔗 [Original Source]({event['url']})")
 
     with tab2:
         with st.spinner("Generating emergency response plan…"):
             resp = generate_response(event)
-        st.markdown(resp)
+            
+        def stream_response():
+            for word in resp.split(" "):
+                yield word + " "
+                time.sleep(0.02)
+                
+        st.write_stream(stream_response)
 
     with tab3:
         with st.spinner("Extracting entities…"):

@@ -24,25 +24,21 @@ GUIDELINES_DIR = Path(__file__).parent.parent.parent / "data" / "guidelines"
 
 
 def _get_embeddings():
-    """Return embeddings model based on configured provider."""
-    provider = os.getenv("LLM_PROVIDER", "openai").lower()
-    if provider == "openai":
-        from langchain_openai import OpenAIEmbeddings
-        return OpenAIEmbeddings(api_key=os.getenv("OPENAI_API_KEY", ""))
-    else:
-        # Mistral doesn't have official embeddings yet — use OpenAI or local
-        try:
-            from langchain_openai import OpenAIEmbeddings
-            api_key = os.getenv("OPENAI_API_KEY", "")
-            if api_key:
-                return OpenAIEmbeddings(api_key=api_key)
-        except Exception:
-            pass
-        # Final fallback: simple TF-IDF style (no API needed)
-        from langchain_community.embeddings import FakeEmbeddings
-        logger.warning("Using FakeEmbeddings — RAG quality will be limited. Set OPENAI_API_KEY for best results.")
-        return FakeEmbeddings(size=1536)
+    """Local embeddings (no API required, works with Ollama)."""
+    try:
+        from langchain_huggingface import HuggingFaceEmbeddings
 
+        logger.info("Using local HuggingFace embeddings")
+
+        return HuggingFaceEmbeddings(
+            model_name="sentence-transformers/all-MiniLM-L6-v2"
+        )
+
+    except Exception as exc:
+        logger.warning(f"Embeddings fallback: {exc}")
+
+        from langchain_community.embeddings import FakeEmbeddings
+        return FakeEmbeddings(size=384)
 
 def load_documents() -> list:
     """Load all .txt and .pdf files from the guidelines directory."""
@@ -284,7 +280,7 @@ def answer_query(question: str, k: int = 4) -> str:
         return _direct_llm_answer(question)
 
     try:
-        retriever = vs.as_retriever(search_kwargs={"k": k})
+        retriever = vs.as_retriever(search_type="mmr", search_kwargs={"k": k, "fetch_k": k * 3})
 
         prompt = ChatPromptTemplate.from_messages(
             [

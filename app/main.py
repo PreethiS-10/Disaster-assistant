@@ -26,14 +26,15 @@ _refresh_task: asyncio.Task | None = None
 
 
 async def _background_refresh():
-    """Continuously refresh the event cache every REFRESH_INTERVAL seconds."""
     while True:
         try:
-            await refresh_cache()
+            await asyncio.wait_for(refresh_cache(), timeout=30)
+        except asyncio.TimeoutError:
+            logger.warning("Refresh timeout")
         except Exception as exc:
             logger.error(f"Background refresh failed: {exc}")
-        await asyncio.sleep(REFRESH_INTERVAL)
 
+        await asyncio.sleep(REFRESH_INTERVAL)
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
@@ -48,7 +49,11 @@ async def lifespan(app: FastAPI):
 
     # Build RAG vector store
     try:
-        build_vectorstore()
+        vs = build_vectorstore()
+        if vs is None:
+            logger.warning("RAG vectorstore not available — fallback mode")
+        else:
+            logger.success("RAG initialized successfully")
     except Exception as exc:
         logger.warning(f"RAG init failed (non-critical): {exc}")
 

@@ -314,11 +314,14 @@ async def fetch_openweather() -> list[dict]:
     """Fetch weather data using Open-Meteo (no API key required)."""
 
     async with httpx.AsyncClient(timeout=TIMEOUT) as client:
-        tasks = [
-            _fetch_city_weather(client, city, lat, lon)  # removed api_key
-            for city, lat, lon in _MONITORED_CITIES
-        ]
-        results = await asyncio.gather(*tasks, return_exceptions=True)
+        results = []
+        for city, lat, lon in _MONITORED_CITIES:
+            try:
+                r = await _fetch_city_weather(client, city, lat, lon)
+                results.append(r)
+            except Exception as e:
+                logger.debug(f"Weather city error: {e}")
+            await asyncio.sleep(0.6)  # Rate limiting protection for Open-Meteo
 
     events = []
     for r in results:
@@ -411,12 +414,20 @@ async def fetch_news(api_key: str | None = None, page_size: int = 30) -> list[di
 
 async def fetch_all_events() -> list[dict]:
     """Fetch from all sources concurrently and return combined list."""
-    tasks = {
-        "eonet": fetch_nasa_eonet(),
-        "usgs": fetch_usgs_earthquakes(),
-        "weather": fetch_openweather(),
-        "news": fetch_news(),
-    }
+    tasks = {}
+    
+    if os.getenv("ENABLE_NASA", "true").lower() == "true":
+        tasks["eonet"] = fetch_nasa_eonet()
+    if os.getenv("ENABLE_USGS", "true").lower() == "true":
+        tasks["usgs"] = fetch_usgs_earthquakes()
+    if os.getenv("ENABLE_WEATHER", "true").lower() == "true":
+        tasks["weather"] = fetch_openweather()
+    if os.getenv("ENABLE_NEWS", "true").lower() == "true":
+        tasks["news"] = fetch_news()
+        
+    if not tasks:
+        logger.warning("All data sources are disabled in configuration.")
+        return []
 
     results = await asyncio.gather(*tasks.values(), return_exceptions=True)
     all_events: list[dict] = []

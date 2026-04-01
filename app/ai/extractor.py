@@ -55,7 +55,12 @@ def extract_entities(text: str) -> dict:
 
         # Strip markdown code fences if present
         raw = re.sub(r"```(?:json)?", "", raw).strip()
-        data = json.loads(raw)
+        try:
+            data = json.loads(raw)
+        except:
+            logger.warning("Trying relaxed JSON parsing")
+            import ast
+            data = ast.literal_eval(raw)
         # Validate / fill defaults
         return {
             "locations": data.get("locations", []),
