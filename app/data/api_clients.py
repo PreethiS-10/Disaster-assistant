@@ -3,6 +3,8 @@ data/api_clients.py
 Async clients for NASA EONET, USGS Earthquakes, OpenWeatherMap and NewsAPI.
 All clients normalise their data into the common DisasterEvent schema.
 """
+
+#EONET - Earth observatory Nature Event Tracker
 from __future__ import annotations
 
 import asyncio
