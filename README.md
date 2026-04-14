@@ -1,22 +1,22 @@
-# 🌍 AI Disaster Response Assistant
+# AI Disaster Response Assistant
 
 > **Real-time disaster monitoring and AI-powered emergency response system**  
 > Built with FastAPI · LangChain · Streamlit · GPT-4 / Mistral
 
 ---
 
-## ✨ Features
+## Features
 
 | Feature | Description |
 |---|---|
-| 🛰️ **Real-time Data** | NASA EONET, USGS Earthquakes, OpenWeatherMap, NewsAPI — refreshed every 60s |
-| 🤖 **GenAI Processing** | LangChain + GPT-4o/Mistral: summarisation, entity extraction, response generation |
-| 🗺️ **Interactive Map** | Folium map with colour-coded severity markers and location search |
-| 🚨 **Smart Alerts** | "Disasters Near Me" with configurable radius + multi-language alerts |
-| 🌐 **Translation** | English ↔ Tamil / Hindi / French / Spanish / Arabic via LLM |
-| 📚 **RAG Q&A** | Ask disaster safety questions — answered from built-in guidelines |
-| 📊 **Analytics** | Severity distribution, type breakdown, risk score histogram |
-| 🐳 **Docker Ready** | Single `docker compose up` to run everything |
+|  **Real-time Data** | NASA EONET, USGS Earthquakes, OpenWeatherMap, NewsAPI — refreshed every 60s |
+|  **GenAI Processing** | LangChain + GPT-4o/Mistral: summarisation, entity extraction, response generation |
+|  **Interactive Map** | Folium map with colour-coded severity markers and location search |
+|  **Smart Alerts** | "Disasters Near Me" with configurable radius + multi-language alerts |
+|  **Translation** | English ↔ Tamil / Hindi / French / Spanish / Arabic via LLM |
+| **RAG Q&A** | Ask disaster safety questions — answered from built-in guidelines |
+| **Analytics** | Severity distribution, type breakdown, risk score histogram |
+| **Docker Ready** | Single `docker compose up` to run everything |
 
 ---
 
@@ -85,7 +85,7 @@ docker compose up --build
 
 ---
 
-## 🗂️ Project Structure
+## Project Structure
 
 ```
 disaster-ai/
@@ -127,7 +127,7 @@ disaster-ai/
 
 ---
 
-## 🔌 API Reference
+## API Reference
 
 Base URL: `http://localhost:8000/api/v1`
 
@@ -151,7 +151,7 @@ Full interactive docs: `http://localhost:8000/docs`
 
 ---
 
-## 🌐 Data Sources
+##  Data Sources
 
 | Source | API | Data Type | Key Required |
 |---|---|---|---|
@@ -162,7 +162,7 @@ Full interactive docs: `http://localhost:8000/docs`
 
 ---
 
-## 🤖 AI Capabilities
+## AI Capabilities
 
 ### Summarisation
 ```python
@@ -197,7 +197,7 @@ answer = answer_query("What should I do during an earthquake?")
 
 ---
 
-## 📚 Adding RAG Guidelines
+## Adding RAG Guidelines
 
 Drop any `.txt` or `.pdf` file into `data/guidelines/` and restart the application. The RAG system will automatically index them.
 
@@ -208,7 +208,7 @@ cp my_emergency_protocol.pdf data/guidelines/
 
 ---
 
-## ⚙️ Configuration
+##  Configuration
 
 | Variable | Default | Description |
 |---|---|---|
@@ -220,7 +220,7 @@ cp my_emergency_protocol.pdf data/guidelines/
 
 ---
 
-## 🏗️ Architecture
+##  Architecture
 
 ```
 ┌─────────────────────────────────────────────────────────────────┐
@@ -246,7 +246,7 @@ cp my_emergency_protocol.pdf data/guidelines/
 
 ---
 
-## 🛠️ Troubleshooting
+##  Troubleshooting
 
 **API keys not working?**
 - Verify keys in `.env` file (no quotes, no spaces)
@@ -273,7 +273,7 @@ MIT License — see LICENSE file for details.
 
 ---
 
-## 🙏 Acknowledgements
+##  Acknowledgements
 
 - [NASA EONET](https://eonet.gsfc.nasa.gov/) for natural event data
 - [USGS](https://earthquake.usgs.gov/) for earthquake data
